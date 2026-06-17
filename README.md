@@ -1,21 +1,35 @@
-SCT_DS_3.py
-SkillCraft Technology Internship Task 3
-Objective
-This project builds a Decision Tree Classifier to predict whether a customer will purchase a product or service using the Bank Marketing Dataset from the UCI Machine Learning Repository.
+### SCT_DS_3.py
 
-Technologies Used
-Python
-Pandas
-NumPy
-Scikit-learn
-Matplotlib
-Seaborn
-Steps
-Load and preprocess the dataset.
-Encode categorical features.
-Split data into training and testing sets.
-Train a Decision Tree Classifier.
-Evaluate model performance using accuracy and confusion matrix.
-Outcome
+**SkillCraft Technology Internship Task 3**
 
-The model predicts customer purchase decisions based on demographic and behavioral data, helping businesses identify potential customers.
+### Objective
+
+Build a Decision Tree Classifier to predict whether a customer will purchase a product or service based on demographic and behavioral data using the Bank Marketing dataset.
+
+### Tools Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Seaborn
+
+### Files
+
+* bank.csv
+* SCT_DS_3.py
+
+### Analysis Performed
+
+* Data Loading and Inspection
+* Data Preprocessing
+* Categorical Data Encoding
+* Train-Test Split
+* Decision Tree Model Training
+* Model Evaluation
+* Decision Tree Visualization
+
+### Outcome
+
+Developed a Decision Tree Classifier to predict customer subscription behavior and analyzed the factors influencing purchase decisions through model evaluation and visualization.
